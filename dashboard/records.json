@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-24T06:59:56.394449-05:00",
+  "fetched_at": "2026-12-26T07:00:00.861470-05:00",
   "source": "Clayton County GA Public Records",
   "date_range": {
-    "start": "2026-12-21",
-    "end": "2026-12-24"
+    "start": "2026-12-23",
+    "end": "2026-12-26"
   },
   "run_window": {
-    "start": "2026-12-21",
-    "end": "2026-12-24"
+    "start": "2026-12-23",
+    "end": "2026-12-26"
   },
   "archive_range": {
     "start": "2026-10-02",
@@ -94,7 +94,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Pre-foreclosure",
         "New this week",
@@ -137,7 +137,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Pre-foreclosure",
         "LLC / corp owner",
@@ -180,7 +180,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -222,7 +222,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -264,7 +264,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -519,7 +519,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -561,7 +561,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -603,7 +603,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -645,7 +645,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -687,7 +687,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -729,7 +729,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -771,7 +771,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Pre-foreclosure",
         "New this week",
@@ -1444,7 +1444,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -1784,7 +1784,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -1910,7 +1910,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -1994,7 +1994,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -2036,7 +2036,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -2079,7 +2079,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -2332,7 +2332,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -2416,7 +2416,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -2626,7 +2626,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -2668,7 +2668,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -2752,7 +2752,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -2878,7 +2878,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -2920,7 +2920,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -3005,7 +3005,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -3257,7 +3257,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -3300,7 +3300,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale",
@@ -3343,7 +3343,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -3679,7 +3679,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -3721,7 +3721,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -3763,7 +3763,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -3805,7 +3805,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -3889,7 +3889,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -3931,7 +3931,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
@@ -4057,7 +4057,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "flags": [
         "Tax delinquent",
         "Tax sale"
